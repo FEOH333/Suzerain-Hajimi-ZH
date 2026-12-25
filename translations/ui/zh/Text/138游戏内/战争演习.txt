@@ -1,0 +1,40 @@
+<color\=#D9D6D6>To attack <sprite name\="attack"> an enemy unit, the player unit needs to be <b>moved to an adjacent tile</b>. Try selecting the Mountaineer unit and clicking on the tile adjacent to the enemy Tank unit.</color>\n=<color\=#D9D6D6>想要进攻 <sprite name\="attack"> 敌方单位，玩家单位需要首先<b>位于与敌方单位相邻的地块</b>。\n尝试选中我方山地师单位，然后点击与敌方坦克单位相邻的地块。</color>\n
+
+
+<color\=#D9D6D6>Every action will spend an <b>Action Point</b> <sprite name\="actionpoint">. The number of Action Points is determined by previous game decisions.</color>\n=<color\=#D9D6D6>每次行动都会花费<b>行动点</b> <sprite name\="actionpoint"> 。\n行动点的数量取决于之前的游戏决定。</color>\n
+
+
+<color\=#D9D6D6>To <b>start a battle</b>, select the Mountaineer and click on the enemy Tank to attack <sprite name\="attack">.</color>\n=<color\=#D9D6D6>想要<b>开始战斗</b>，请选中我方山地师单位，然后点击敌方坦克以攻击 <sprite name\="attack">。</color>\n
+
+
+<color\=#D9D6D6>Several enemy units have joined the fight to <b>support the battle</b>. Their support value <sprite name\="support"> is added to the defending unit's defence value <sprite name\="defence"> resulting in a potential loss of organization points <sprite name\="organization">.</color>\n=<color\=#D9D6D6>数个敌方单位正在<b>支援战斗</b>。\n他们的支援值 <sprite name\="support"> 会添加到防守单位的防御值 <sprite name\="defence"> 中，从而可能导致我方单位的组织度 <sprite name\="organization"> 损失。</color>\n
+
+
+<color\=#D9D6D6>To get the upper hand in this fight, try <b>supporting the battle</b> with adjacent player units. Select a unit and click either on the attacking unit or defending unit to support the battle.\n</color>\nNote: If the attack value <sprite name\="attack"> of the attacker and the defence value <sprite name\="defence"> of the defender are equal, the attacker gets a disadvantage of -1.=<color\=#D9D6D6>想要在战斗中占据上风，可以尝试使用战斗单位的相邻单位来<b>支援战斗</b>。\n选择一个我方的相邻单位，然后点击攻击单位或防守单位以支援战斗。\n</color>\n注意：如果攻击单位的攻击值 <sprite name\="attack"> 与防守单位的防御值 <sprite name\="defence"> 相等，攻击方会处于 -1 的劣势。
+
+
+<color\=#D9D6D6>Supporting with only one unit isn't enough to tip the scales. Try <b>supporting with another unit</b>.</color>\n=<color\=#D9D6D6>仅靠一个单位支援不足以扭转局势。\n尝试<b>再派一个单位支援</b>。</color>\n
+
+
+<color\=#D9D6D6>Click "End Turn" to see how the battle plays out.</color>\n=<color\=#D9D6D6>点击“结束回合”以查看战斗表现。</color>\n
+
+
+<color\=#D9D6D6>Support the <b>Naval Battle</b> by moving the player Submarine to an adjacent tile and clicking on the defending unit to join the battle.</color>\n=<color\=#D9D6D6>想要支援<b>海战</b>，需要将我方潜艇单位移至与进攻单位或防守单位相邻的地块，然后点击以上单位加入战斗。</color>\n
+
+
+<color\=#D9D6D6>Naval Units can disengage from a fight to reposition themselves or to flee. Try disengaging from the battle by clicking on the player Submarine and moving it away.\n</color>\nNote: Naval Units can move to any free sea tile with just one action point.=<color\=#D9D6D6>海军单位可以脱离战斗以重新部署。\n尝试移动我方潜艇以脱离战斗。\n</color>\n注意：海军单位只需一个行动点即可移至任意海上自由地块。
+
+
+<color\=#D9D6D6>Support the battle again by selecting the player Submarine and clicking on the player Military Ship to enter the battle. </color>\n=<color\=#D9D6D6>选择我方潜艇并点击我方军舰，以再次支援战斗。 </color>\n
+
+
+<color\=#D9D6D6>End the turn to see the battle play out.</color>\n=<color\=#D9D6D6>结束回合以查看战斗表现。</color>\n
+
+
+<color\=#D9D6D6><b>Support the Land battle with your Naval Unit</b>, by clicking on the Military Ship adjacent to the battle and clicking on the defender of the fight.\n</color>\n=<color\=#D9D6D6><b>可使用您的海军单位支援陆战</b>，选中与陆战相邻的军舰单位并点击战斗的防御方。\n</color>\n
+
+
+<color\=#D9D6D6>If you have <b>Action Points left</b>, but don't want to start a new battle, it might prove useful to position your units for the next turn, fortify them to get a defence bonus, or deploy new units.\n</color>\nNote: Certain unit types have advantages or disadvantages on certain terrain. E.g. Mountaineer Units do best on mountain tiles.=<color\=#D9D6D6>如果您还剩余<b>行动点</b>，但不想开始新的战斗，那么为下一回合调整部队位置、加固部队以获得防御加成或部署新部队可能会非常有用。\n</color>\n注意：某些兵种在特定地形上具有优势或劣势。\n例如，山地师单位在山地地块上表现最好。
+
+
+<color\=#D9D6D6>Enter the Sandbox Tutorial, and try your luck at capturing the enemy city. </color>\n=<color\=#D9D6D6>进入沙盒教程，尝试攻占敌方城市。</color>\n

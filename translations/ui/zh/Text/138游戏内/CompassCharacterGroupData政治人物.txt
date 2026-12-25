@@ -1,0 +1,3 @@
+Sordish Politicians=其他索德兰政治家
+
+Political Figures=政治人物

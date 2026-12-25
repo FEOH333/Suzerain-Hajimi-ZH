@@ -1,0 +1,12 @@
+// 战争行动与阶段名称（与 4.0 数据库同步）
+Operation: Golden Shield=金盾行动
+Operation: Total Tranquility=全面宁静行动
+Tutorial=教程
+Operation: Golden Shield - Phase I=金盾行动 - 第一阶段
+Invasion of Pales=入侵帕雷
+Operation: Golden Shield - Phase II=金盾行动 - 第二阶段
+Operation: Golden Shield - Phase III=金盾行动 - 第三阶段
+Operation: Total Tranquility - Phase I=全面宁静行动 - 第一阶段
+Operation: Total Tranquility - Phase II=全面宁静行动 - 第二阶段
+Operation: Total Tranquility - Phase III=全面宁静行动 - 第三阶段
+Operation Tutorial=作战教程

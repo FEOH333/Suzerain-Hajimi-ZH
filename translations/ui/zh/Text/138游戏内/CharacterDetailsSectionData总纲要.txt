@@ -1,0 +1,111 @@
+1908, Deyr=1908，德伊尔
+1908, Holsord=1908，霍尔索德
+1908, Lachaven=1908，拉查文
+
+Petr Vectern=彼得·维克顿
+Lucian Galade (since 57), Petr Vectern (54-57)=卢西安·加拉德（57至今），彼得·维克顿（54-57）
+Gloria Tory (since 57), Petr Vectern (54-57)=格洛丽亚·托利（57至今），彼得·维克顿（54-57）
+Albin Clavin (since 57), Petr Vectern (54-57)=阿尔宾·克拉文（57至今），彼得·维克顿（54-57）
+
+1930，<link\="0x0100004600017509"><color\=#197787>Holsord State University</color></link><alpha\=#FF>, Law=1930，<link\="0x0100004600017509"><color\=#197787>霍尔索德国立大学</color></link><alpha\=#FF>, 法律系
+1930, Holsord State University, Law=1930，霍尔索德国立大学，法律系
+1930，<link\="0x01000046000171F1"><color\=#197787>Lachaven</color></link><alpha\=#FF> Business School, Economics=1930，<link\="0x01000046000171F1"><color\=#197787>拉查文</color></link><alpha\=#FF>商学院, 经济学
+1930, Lachaven Business School, Economics=1930，拉查文商学院，经济学
+1930，<link\="0x01000046000171F5"><color\=#197787>Deyr</color></link><alpha\=#FF> University of Culture, History=1930，<link\="0x01000046000171F5"><color\=#197787>德伊尔</color></link><alpha\=#FF>文化大学, 历史系
+1930, Deyr University of Culture, History=1930，德伊尔文化大学，历史系
+
+Monica Rayne=莫妮卡·雷恩
+Monica Rayne (former)=莫妮卡·雷恩（前）
+Franc Rayne, Deana Rayne=弗兰克·雷恩，迪安娜·雷恩
+
+Vina Toras=维娜·托拉斯
+Vina Sazon=维娜·萨宗
+Vina Reinhart=维娜·莱因哈特
+Vina Toras, Romus the Second Toras=维娜·托拉斯，罗穆斯二世·托拉斯
+Vina Toras, Taddeus the Second Toras=维娜·托拉斯，塔迪斯二世·托拉斯
+Vina Toras, Valero the Second Toras=维娜·托拉斯，瓦莱罗二世·托拉斯
+Vina Toras, Ardos Toras=维娜·托拉斯，阿尔多斯·托拉斯
+Romus the Second Toras, Vina Toras=维娜·托拉斯，罗穆斯二世·托拉斯
+Taddeus the Second Toras, Vina Toras=维娜·托拉斯，塔迪斯二世·托拉斯
+Valero the Second Toras, Vina Toras=维娜·托拉斯，瓦莱罗二世·托拉斯
+Ardos Toras, Vina Toras=维娜·托拉斯，阿尔多斯·托拉斯
+Romus the Second Toras, Vina Sazon=维娜·萨宗，罗穆斯二世·托拉斯
+Taddeus the Second Toras, Vina Sazon=维娜·萨宗，塔迪斯二世·托拉斯
+Valero the Second Toras, Vina Sazon=维娜·萨宗，瓦莱罗二世·托拉斯
+Ardos Toras, Vina Sazon=维娜·萨宗，阿尔多斯·托拉斯
+Romus the Second Toras, Vina Reinhart=维娜·莱因哈特，罗穆斯二世·托拉斯
+Taddeus the Second Toras, Vina Reinhart=维娜·莱因哈特，塔迪斯二世·托拉斯
+Valero the Second Toras, Vina Reinhart=维娜·莱因哈特，瓦莱罗二世·托拉斯
+Ardos Toras, Vina Reinhart=维娜·莱因哈特，阿尔多斯·托拉斯
+Romus the Second, Vina=维娜·托拉斯，罗穆斯二世·托拉斯
+Ardos, Vina=维娜·托拉斯，阿尔多斯·托拉斯
+Valero the Second, Vina=维娜·托拉斯，瓦莱罗二世·托拉斯
+Taddeus the Second, Vina=维娜·托拉斯，塔迪斯二世·托拉斯
+<link\="0x010000520001565C"><color\=#197787>Vina Toras</color></link><alpha\=#FF>=<link\="0x010000520001565C"><color\=#197787>维娜·托拉斯</color></link><alpha\=#FF>
+<link\="0x0100006A0001ABD3"><color\=#197787>Vina Toras</color></link><alpha\=#FF>, Romus the Second Toras=<link\="0x0100006A0001ABD3"><color\=#197787>维娜·托拉斯</color></link><alpha\=#FF>，罗穆斯二世·托拉斯
+<link\="0x0100006A0001ABD3"><color\=#197787>Vina Toras</color></link><alpha\=#FF>, Valero the Second Toras=<link\="0x0100006A0001ABD3"><color\=#197787>维娜·托拉斯</color></link><alpha\=#FF>，瓦莱罗二世·托拉斯
+<link\="0x0100006A0001ABD3"><color\=#197787>Vina Toras</color></link><alpha\=#FF>, Taddeus the Second Toras=<link\="0x0100006A0001ABD3"><color\=#197787>维娜·托拉斯</color></link><alpha\=#FF>，塔迪斯二世·托拉斯
+<link\="0x010000520001565C"><color\=#197787>Vina Toras</color></link><alpha\=#FF>, Ardos Toras=<link\="0x010000520001565C"><color\=#197787>维娜·托拉斯</color></link><alpha\=#FF>，阿尔多斯·托拉斯
+
+Ardos Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Toras=阿尔多斯·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·托拉斯
+Romus the Second Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Toras=罗穆斯二世·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·托拉斯
+Valero the Second Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Toras=瓦莱罗二世·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·托拉斯
+Taddeus the Second Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Toras=塔迪斯二世·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·托拉斯
+
+Ardos Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Reinhart=阿尔多斯·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·莱因哈特
+Romus the Second Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Reinhart=罗穆斯二世·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·莱因哈特
+Valero the Second Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Reinhart=瓦莱罗二世·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·莱因哈特
+Taddeus the Second Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Reinhart=塔迪斯二世·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·莱因哈特
+
+Ardos Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Sazon=阿尔多斯·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·萨宗
+Romus the Second Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Sazon=罗穆斯二世·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·萨宗
+Valero the Second Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Sazon=瓦莱罗二世·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·萨宗
+Taddeus the Second Toras, <link\="0x0100006A0001AB35"><color\=#197787>Vina</color></link><alpha\=#FF> Sazon=塔迪斯二世·托拉斯，<link\="0x0100006A0001AB35"><color\=#197787>维娜</color></link><alpha\=#FF>·萨宗
+
+Valero "the Frail" Toras=“弱者”瓦莱罗·托拉斯
+
+<link\="0x010000520007B2F5"><color\=#197787>Lena Toras</color></link><alpha\=#FF> (1931-42), <link\="0x010000BE00002460"><color\=#197787>Lucita</color></link><alpha\=#FF> Azaro Toras (1956- )=<link\="0x010000520007B2F5"><color\=#197787>莉娜·托拉斯</color></link><alpha\=#FF>（31-42），<link\="0x010000BE00002460"><color\=#197787>露西塔</color></link><alpha\=#FF>·阿扎罗·托拉斯（56-）
+<link\="0x010000520007B2F5"><color\=#197787>Lena Toras</color></link><alpha\=#FF> (1931-42)=<link\="0x010000520007B2F5"><color\=#197787>莉娜·托拉斯</color></link><alpha\=#FF>（31-42）
+<link\="0x010000520007B2F5"><color\=#197787>Lena Toras</color></link><alpha\=#FF> (1931-42), <link\="0x010000BE00002460"><color\=#197787>Lucita</color></link><alpha\=#FF> Azaro Toras (1956-57)=<link\="0x010000520007B2F5"><color\=#197787>莉娜·托拉斯</color></link><alpha\=#FF>（31-42），<link\="0x010000BE00002460"><color\=#197787>露西塔</color></link><alpha\=#FF>·阿扎罗·托拉斯（56-57）
+<link\="0x010000520007B2F5"><color\=#197787>Lena Toras</color></link><alpha\=#FF> (1931-42), <link\="0x0100005200015730"><color\=#197787>Pabel</color></link><alpha\=#FF> Adria (1957- )=<link\="0x010000520007B2F5"><color\=#197787>莉娜·托拉斯</color></link><alpha\=#FF>（31-42），<link\="0x0100005200015730"><color\=#197787>帕贝尔</color></link><alpha\=#FF>·阿德里亚（57-）
+<link\="0x010000520007B2F5"><color\=#197787>Lena Toras</color></link><alpha\=#FF> (1931-42), <link\="0x0100005200015730"><color\=#197787>Pabel Adria</color></link><alpha\=#FF> (1957- )=<link\="0x010000520007B2F5"><color\=#197787>莉娜·托拉斯</color></link><alpha\=#FF>（31-42），<link\="0x0100005200015730"><color\=#197787>帕贝尔·阿德里亚</color></link><alpha\=#FF>（57-）
+Lena Toras=莉娜·托拉斯
+Lena Toras (1931-42)=莉娜·托拉斯（1931-1942）
+Lena Toras (1931-42), Lucita Azaro Toras (1956- )=莉娜·托拉斯（31-42），露西塔·阿扎罗·托拉斯（56-）
+Lena Toras (1931-1942), Lucita Azaro Toras (1956-57)=莉娜·托拉斯（31-42），露西塔·阿扎罗·托拉斯（56-57）
+Lena Toras (1931-42), Pabel Adria (1957- )=莉娜·托拉斯（31-42），帕贝尔·阿德里亚（57-）
+
+Rizian Revolutionary Committee=里齐亚革命委员会
+
+1924, Royal Council Tutorship=1924，皇家委员会
+1924, University of <link\="0x0100006A0001B08B"><color\=#197787>Iza</color></link><alpha\=#FF>, History, Economics and Politics=1924，<link\="0x0100006A0001B08B"><color\=#197787>伊扎</color></link><alpha\=#FF>大学，历史、经济和政治专业
+1924, University of Iza, History, Economics and Politics=1924，伊扎大学，历史、经济和政治专业
+1924, Camp Domus Academy=1924，多莫斯营军官学校
+
+1957, Porte Drazon=1957，德拉松港
+1958, Kingdom of Rumburg=1958，伦堡王国
+1958, Porte Drazon=1958，德拉松港
+
+
+
+Born:=出生日期：
+Vice President:=副总统：
+Succeeded By:=后继者:
+Alma Mater:=母校：
+Spouse:=配偶：
+In Office:=任期：
+Affiliations:=所属：
+Children:=孩子：
+Assumed Office:=任职时间:
+Preceded By:=前任：
+Died:=去世:
+Background:=背景:
+In Reign:=在位：
+
+
+
+
+
+
+
+

@@ -1,0 +1,77 @@
+// HUDStatData
+
+Government Budget=政府预算
+Personal Wealth=个人财富
+Authority=权威
+Energy=能源
+Budget=预算
+Battle Ships=军舰
+Trucks=支援
+Tanks=坦克
+Submarines=潜艇
+Manpower=人力
+Equipment=装备
+Fighter Planes=战斗机
+Bomber Planes=轰炸机
+
+
+// HUDTextStatData
+
+Economy=经济
+Growing=增长
+Stable=稳定
+Unstable=不稳定
+Danger=危险
+
+
+// GraphPanelData
+
+Economic Stability=经济走势
+In the graph below, you can track the economic stability changes over time and use the filter to explore historical data.=您可以在下图查看经济形势，并使用过滤器探索历史数据。
+
+
+// WarProductionPanelData
+
+Rizian Armed Forces=里齐亚武装部队
+Resources & Units=资源 & 单位
+
+
+// TutorialPanelData
+
+War Tutorial=战争教程
+War Production Tutorial=军事训练教程
+
+
+// PanelBarText
+
+Negotiation Leverage=谈判筹码
+
+
+// PanelCounterText
+
+Final Budget=最终预算
+
+
+// OneTimeDecreesPanelData
+
+Presidential Decrees=总统令
+You can select up to three decrees to enact.=您最多可以选择 3 个法令来制定。
+Royal Decrees=皇家法令
+
+
+// FactionsPageData
+
+Factions=派别
+Noble Houses=家族
+Legislative=立法
+THE GRAND NATIONAL ASSEMBLY=大国民议会
+Judiciary=司法
+THE SUPREME COURT=最高法院
+House of Delegates=代表院
+
+
+
+
+
+
+

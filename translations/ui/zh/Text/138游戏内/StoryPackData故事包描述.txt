@@ -1,0 +1,37 @@
+Main Story=主故事
+Republic of Sordland=索德兰共和国
+Anton Rayne=安东·雷恩
+4th President of Sordland=索德兰第四任总统
+Anton Rayne has been elected the 4th President of Sordland amidst a deep recession, demands for reform and external pressures. His victory followed a campaign focused on turning a new page and recovery from economic hardship, striking a chord with a divided electorate. \n\nNow, as his administration takes shape, uncertainty lingers in the halls of power. Rayne faces a nation burdened by institutional fatigue, cautious optimism and the quiet urgency of change.=安东·雷恩在严重经济衰退、改革呼声与外部压力交织的背景下，当选为索德兰第四任总统。他的胜选源于一场致力于开启新篇章、走出经济困境的竞选，并在分裂的选民中引发了共鸣。\n\n如今，随着新政府逐步成形，权力殿堂之中仍弥漫着不确定性。雷恩面对的是一个背负着制度疲态、怀揣谨慎乐观，而又暗涌变革紧迫感的国家。
+Government:=政府:
+Presidential Republic=总统共和制
+Population:=人口：
+36 Million=3600 万
+37 Million=3700 万
+Economy:=经济:
+In Recession=经济衰退时期
+Military:=军事：
+Major Power=主要大国
+Starting Date:=开始日期:
+1954=1954
+
+
+
+Story DLC=故事DLC
+Kingdom of Rizia=里齐亚王国
+Romus Toras=罗穆斯·托拉斯
+King of Rizia=里齐亚国王
+King Romus Toras has ascended to the throne. His reign begins under geopolitical strife, contention between noble houses, and demands for the reclamation of lost lands. A monarch born into privilege yet crowned in crisis, Romus inherits a troubled realm and the burden of restoring the Golden Kingdom’s fractured prestige. \n\nThe natural resource economy stagnates, welfare burdens strain the treasury, and whispers of reform grow louder within court and country. Inheriting a legacy both revered and contested, he must navigate a kingdom caught between tradition and transformation.=King Romus Toras has ascended to the throne. His reign begins under geopolitical strife, contention between noble houses, and demands for the reclamation of lost lands. A monarch born into privilege yet crowned in crisis, Romus inherits a troubled realm and the burden of restoring the Golden Kingdom’s fractured prestige. \n\nThe natural resource economy stagnates, welfare burdens strain the treasury, and whispers of reform grow louder within court and country. Inheriting a legacy both revered and contested, he must navigate a kingdom caught between tradition and transformation.
+Semi-Constitutional Monarchy=二元君主立宪制
+40 Million=4000 万
+State Religion:=国教:
+Wruhecism=乌鲁赫教
+Key Exports:=主要出口:
+Gas, Gold, and Wine=天然气、黄金和葡萄酒
+1950=1950
+
+
+
+
+
+

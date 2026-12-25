@@ -1,0 +1,22 @@
+Election Campaign Promises=竞选承诺
+As Anton Rayne, you have made consequential promises to the people of Sordland to gain their votes in the 1953 election campaign. Consider these commitments carefully.=作为安东·雷恩，你向索德兰人民做出了重要的承诺，以便在 1953 年的竞选活动中赢得他们的选票。因此请仔细考虑这些承诺。
+
+Constitutional Changes=宪制改革
+
+Emergency Decree=紧急法令
+
+Term Budget=任期预算
+You can distribute the budget between the four branches below. Increasing the budget will result in an improvement of the branch which may also unlock new policy options, while maintaining may result in no visible changes and decreasing may result in a loss of efficiency.=您可以在以下四个部门之间分配预算。增加预算会使部门得到改善，也可能会带来新的政策选择，而维持预算可能不会带来明显变化，减少预算可能会导致效率下降。
+
+Privatization=私有化
+The companies below represent the two largest state corporations which play a key role in several strategic industries. You can privatize them by selling a minority, majority or the entirety of the companies to private interests.=以下公司代表了索德兰两家最大的国有企业，它们在多个战略产业中发挥着关键作用。您可以将这些公司私有化，将少数、多数或全部股份出售给私人利益集团。
+
+Nationalization=国有化
+The companies below represent the two largest private corporations which play a key role in the Sordish economy. You can nationalize them by transferring a minority, majority or the entirety of the shares of these companies to the state.=以下公司代表了在索德兰经济中发挥关键作用的两家最大的私营企业。您可以将这些公司的少数、多数或全部股份转让给国家，从而实现国有化。
+
+Prologue Choices=序章选择
+
+
+
+
+

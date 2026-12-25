@@ -1,0 +1,36 @@
+Assembly=议会
+Business=商业
+Cabinet=内阁
+Council=委员会
+Family=家人
+Foreign Leaders=外国领导人
+Former Presidents=前总统
+Party Leaders=各党的领导人
+State Figures=重要
+Supreme Court=最高法院
+Ideologies=意识形态
+Important Events=重要事件
+Misc History=杂项
+Timeline=历史时间线
+Cities=城市
+Countries=国家
+Landmarks=地标
+Regions=区域
+Corporations=企业
+// 派别
+Governmental=政府机关
+Inter-Governmental=国际组织
+Misc Organisations=其他
+Political=政治组织
+Political Parties=政治党派
+
+
+
+
+
+
+
+
+
+
+

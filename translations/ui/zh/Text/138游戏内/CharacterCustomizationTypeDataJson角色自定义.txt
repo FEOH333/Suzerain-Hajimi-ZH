@@ -1,0 +1,6 @@
+Accessories=配饰
+Attire=着装
+Background=背景
+Facial Hair=胡须
+FacialHair=胡须
+Hair=发型

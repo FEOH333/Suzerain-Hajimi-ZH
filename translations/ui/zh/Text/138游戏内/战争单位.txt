@@ -1,0 +1,54 @@
+Bomber Fleet=轰炸机编队
+Increased Air strike Damage=提升空袭伤害
+
+Fighter Fleet=战斗机编队
+Adds support=提供支援
+
+Tank=坦克
+Armored Divisions move faster on supply lines but suffer when attacking mountains. Their armor makes them a versatile option. =装甲师在补给线上移动速度更快，但在进攻山区时会受到影响。装甲师的装甲使其成为一种多用途选择。
+
+Infantry=步兵
+Infantry Divisions are the backbone of the army, composed of a few thousand professional soldiers.=步兵师是军队的骨干，由几千名职业军人组成。
+
+Militia=民兵
+Militia Divisions are made out of a few thousand volunteer fighters, often sent to the frontlines with little training.=民兵师由几千名志愿战士组成，他们往往未经训练就被派往前线。
+
+Paratrooper=伞兵
+Paratroopers can be deployed behind enemy lines to cut supply lines and help facilitate breakthroughs.  =伞兵可以部署在敌人后方，切断补给线，帮助突破。  
+
+Golden Guard=黄金卫队
+The Golden Guard are elite soldiers acting as the official bodyguard of the King. They are particularly skilled at defensive tasks.=黄金卫队是充当国王官方保镖的精锐士兵。他们尤其擅长防御任务。
+
+Azaro Elites=阿扎罗部队
+Azaro Elites are battle hardened veterans mobilized by House Azaro, specialized in offensive operations.=阿扎罗部队是阿扎罗家族动员的久经沙场的老兵，专门从事进攻行动。
+
+Sazon Levies=萨宗部队
+Sazon Levies are infantry troops that excel at support duties, operating in service of House Sazon.=萨宗征召团是擅长支援任务的步兵部队，为萨宗家族服务。
+
+Toras Levies=托拉斯部队
+Toras Levies are infantry troops, trained to hold the line while providing vital support to allied forces, embodying the steadfast strength of House Toras.=托拉斯部队训练有素，能够坚守阵地，同时为友军提供重要支援，体现了托拉斯家族的坚定力量。
+
+Marine=海军陆战队
+Marines are special forces trained in storming coasts and establishing beachheads. These units can be deployed from ships.=海军陆战队是受过突击海岸和建立滩头阵地训练的特种部队。这些部队可以从事海岸登陆行动。
+
+Mercenary=雇佣兵
+Mercenaries are soldiers mobilized to fight for Rizia against enemies.=雇佣兵是被动员起来为里齐亚对抗敌人的士兵。
+
+Mountaineer=山地师
+Mountaineer Divisions are specialized forces that excel at mountain combat. They face no penalties while moving on mountains.=山地师是擅长山地作战的特种部队。他们在山地行动时不会受到任何惩罚。
+
+Support=支援
+Support Divisions are agile units that move faster on supply lines but will suffer when attacking mountains.=支援师是灵活的单位，在补给线上移动速度更快，但在进攻山区时会受到影响。
+
+Flagship=旗舰
+A Flagship is the pride of the fleet, a nearly unsinkable mass of steel capable of carrying out varied tasks with its large batteries.=旗舰是舰队的骄傲，一艘几乎永不沉没的钢铁巨舰，其能够执行各种任务。
+
+Military ship=军舰
+This Ship specializes in supporting coastal warfare with their firepower, but is also capable of holding its own in regular sea encounters. =该舰擅长利用火力支援近海作战，但也有能力在常规海上遭遇中保持自己的力量。 
+
+Submarine=潜艇
+Submarines excel at supporting other ships during naval battles. They are notoriously hard to kill in naval engagements. =潜艇擅长在海战中支援其他船只。在海战中他们极难被消灭。
+
+
+
+

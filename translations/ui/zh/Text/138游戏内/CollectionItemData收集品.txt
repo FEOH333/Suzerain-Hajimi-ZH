@@ -1,0 +1,117 @@
+Whiskey Bottle=威士忌酒瓶
+An Erlory maroon, 30 years aged—a bottle of pure harmony, each sip unfolds layers of complex flavors, transporting one to the serene highlands of Sordland.=埃洛里褐红葡萄酒，30 年陈酿 -- 一瓶纯粹的和谐之酒，每一口都能品尝到层层叠叠的复杂风味，让人仿佛置身于宁静的索德兰高原。
+
+Wine Bottle=葡萄酒瓶
+A testament to Sordland's fertile lands, this wine bottle holds a crimson elixir made from your own vineyard. Its deep notes serve as a refreshing reminder of home—a symbol of personal accomplishment and Sordish terroir.=这瓶酒是索德兰肥沃土地的见证，它盛放着从您自己的葡萄园中酿造的深红色美酒。深沉的酒香沁人心脾，让人联想到家乡 -- 个人成就和索德兰风土的象征。
+
+Cigar Box=雪茄盒
+A gift from Walter Tusk, this box emanates a distinct, rich aroma of tobacco leaves toasted in the Lespian sunshine and rolled by the finest Lespian cigar-makers. Each cigar within it speaks of power, wealth, and the complex intricacies of Sordish and Lespian oligarchy.=这盒雪茄是沃尔特·图斯克赠送的礼物，散发着莱斯皮亚阳光下烘烤过的烟叶和莱斯皮亚最好的雪茄制造商卷制的雪茄的独特而浓郁的香气。盒中的每支雪茄都彰显着权力、财富以及索德兰和莱斯皮亚寡头政治的复杂性。
+
+Car Key=车钥匙
+It isn't merely a key, but an emblem of speed, power, and luxury. Its cold metal holds the thrill of driving a sports car, embodying the prestige of the Randolfini brand, a classic Lespian auto giant.=它不仅仅是一把钥匙，更是速度、力量和奢华的象征。它冰冷的金属蕴含着驾驶跑车的快感，体现了莱斯皮经典汽车巨头兰多菲尼品牌的尊贵。
+
+Gun=枪
+This stark piece of Sordish weaponry, a stark echo of conflict, weighs heavy with the tension of a nation at war. It serves as a grim reminder of the challenges Sordland faces, and the grit needed to navigate them.=这是一把索德兰武器，是冲突的鲜明回声，承载着一个处于战争状态的国家的紧张气氛。它冷酷地提醒着我们，索德兰面临着挑战，而克服挑战需要勇气。
+
+Headphones=耳机
+These headphones, with their tangle of wires and worn pads, have become your companion in the midst of war. Their soundscape forms a bubble of focus amidst the chaos, providing clarity when it is needed most.=这些耳机，带着纠缠的电线和磨损的衬垫，已成为你在战争中的伴侣。它们构筑的声景于混沌之中形成一处心无旁骛的真空，在最需要的时候提供清晰的声音。
+
+Serge's Pocket Watch=谢尔盖的怀表
+A timeless memento of friendship, this watch once belonged to your loyal driver, Serge Wolkner. Each tick whispers stories of camaraderie and loyalty, echoing the rhythm of your shared journey.=这只表曾经属于您的忠实司机谢尔盖·沃尔克纳。是友谊的永恒纪念。每一个刻度都在低声诉说着友情和忠诚，呼应着你们共同旅程的节奏。
+
+FC Anrica Trophy=安里卡足球俱乐部奖杯
+A reminder of the triumph of spirit and sportsmanship, this gleaming trophy, engraved with the illustrious FC Anrica crest, marks your investment in the team. The stadium roars live in this symbol, capturing the essence of Sordish athleticism and camaraderie.=这座熠熠生辉的奖杯镌刻着安里卡足球俱乐部辉煌的队徽，是精神和体育精神胜利的见证，标志着您对球队的投资。这个奖杯象征着体育场的咆哮，捕捉到了索德运动精神和友谊的精髓。
+
+Kesaro's Lighter=凯萨罗的打火机
+A seemingly simple device that once saved a life from a bullet. Every spark it creates illuminates a tale of narrow escapes and unpredictable turns of fate.=一个看似简单的装置曾从子弹下拯救了一条生命。它产生的每一束火花，都照亮了一个狭路相逢、命运无常的故事。
+
+Armadine Radio=阿玛丁的收音机
+Crafted in the buzzing workshops of Ventrie City, Arcasia, this sleek radio is more than a device—it's a connection. Tuned to frequencies from around the globe, it stands as a reminder of your shrewd investments, and a beacon of broadcast excellence.=这款时尚的收音机是在阿卡西亚文特里城热闹的车间里制作的，它不仅仅是一个设备，更是一种联系。它可以调谐全球各地的频率，是您精明投资的见证，也是卓越广播的灯塔。
+
+USP Brooch=统一索德兰党胸针
+Worn during the election campaign, this brooch is a symbol of your political journey. Despite its small size, it carries the weight of a nation's hopes and the fierce urgency of change.=这枚胸针在竞选期间佩戴，是您政治历程的象征。尽管它的尺寸很小，却承载着一个国家的希望和变革的紧迫感。
+
+Circas's Poem Book=切尔克斯诗集
+Holding this book is like touching the heart of a fallen poet. Each verse within it echoes with the grief and glory of a nation, and a solitary voice silenced too soon.=拿着这本书就像触动了一个堕落诗人的心。其中的每一节都回响着一个国家的悲伤和荣耀，一个孤独的声音很快就沉默了。
+
+King Egmund's Dagger=埃格蒙德国王的匕首
+An ancient relic passed down through generations, this dagger tells tales of King Egmund's reign. A reminder of the weight of leadership, it's more than a weapon—it's a piece of Sordish history.=作为世代相传的古老遗物，这把匕首讲述了埃格蒙德国王的统治故事。它不仅是一件武器，更是一段索德兰的历史，提醒着人们领导的重要性。
+
+Ceremonial Scissors=礼仪剪刀
+A gleaming symbol of progress, these scissors, used to cut ribbons at infrastructure project inaugurations, are a tangible reminder of your contributions to the modern face of Sordland.=这把闪闪发光的剪刀是进步的象征，在基础设施项目落成典礼上被用来剪彩，是您对索德兰现代面貌所做贡献的具体纪念。
+
+Aschraf Candle=阿什拉夫蜡烛
+This solemn candle, lit during the Bludish community's Aschraf Anniversary event, softly whispers the stories of unity in diversity. Each flicker echoes with the strength of a people, their history and struggles, painting a picture of resilience and hope.=这支庄严的蜡烛是在布尔德社区的阿什拉夫周年纪念活动期间点燃的，它轻声诉说着多样性中的团结故事。每一次闪烁都回荡着一个民族的力量、历史和奋斗，描绘出一幅坚韧和希望的画面。
+
+Underhall Trophy=安德霍尔建筑公司奖杯
+A shining symbol of entrepreneurial success, this trophy marks your investment in Underhall. It stands as an attestation to Sordland's infrastructural growth and the promise of prosperity.=这座奖杯是创业成功的光辉象征，标志着您对安德霍尔的投资。它见证了索德兰基础设施的发展，也预示着繁荣的前景。
+
+Sordish Goat Statue=索德兰山羊雕像
+This intricate statue of a Sordish goat stands as a beacon of national pride. Crafted in minute detail, it's a quiet celebration of the country's heritage and natural bounty.=这座精致的索德兰山羊雕像是民族自豪感的灯塔。雕像制作精细，是对国家遗产和自然财富的静谧赞颂。
+
+Torn Family Photo=破碎的全家福
+This photo, torn at the edges, speaks volumes of love lost and bridges burned. It serves as a poignant reminder of personal sacrifices made in pursuit of national leadership.=这张边缘破损的照片充分表达了逝去的爱和焚毁的桥梁。它凄美地提醒人们，在追求国家领导权的过程中个人的牺牲。
+
+Lena's Wedding Ring\n=莉娜的结婚戒指
+Your wife Lena’s wedding ring, recovered from her body after the fateful boating trip. The large blue amethyst still reminds you of her eyes, your names carved into the gold a reminder of what should’ve lasted forever.\n=你妻子莉娜的结婚戒指，在那次灾难性的乘船之旅后从她身上找到的。那颗巨大的蓝色紫水晶仍然让你想起她的眼睛。你们刻在黄金上的名字提醒着你，你们本应天长地久。
+
+Valenqiris Postcard\n=瓦伦基里斯明信片
+Crowded, sun-kissed beaches adorn this postcard. Heaven to some, although others may prefer a more private, secluded seaside retreat. It’s an homage to Rizia’s blossoming tourist industry, sent with personal regards from Marcel Koronti.\n=明信片上的海滩人潮涌动、阳光明媚。对有些人来说，这是天堂，但有些人可能更喜欢私密、幽静的海滨度假胜地。这是马塞尔·科龙蒂向里齐亚蓬勃发展的旅游业表达的敬意。
+
+Iza Gate Key=伊扎大门钥匙
+The ornamental key to Iza’s historical Mousser gate, symbolizing the control of House Sazon over the city. The Sazon’s cactus emblem is beautifully molded out of gold, polished and glimmering in the light. =伊扎历史悠久的穆瑟门的装饰钥匙，象征着萨宗家族对这座城市的控制。萨宗的仙人掌徽章由黄金雕刻而成，在光线下闪闪发光。
+
+Intermerkopum Rings\n=国际梅尔科帕环
+This intricate system of interlocking rings represents the carefully crafted unity among Merkopa’s many nations. An incredible feat given their many differences and interests. May it last for many decades to come.=这套错综复杂的环状结构象征着梅尔科帕众多国家之间形成的团结。考虑到他们之间存在的诸多差异和利益冲突，这是一个令人难以置信的壮举。愿它能在未来的几十年里继续存在。
+
+Wruhecist Medallion=乌鲁赫徽章
+Discovered during preliminary explorations of the Meftiem International Trade Zone, this solid gold Wruhecist medallion is believed to be one of the oldest relics of the ancient Rezenid Empire. The remarkably preserved intricate religious engravings still carry the same symbolism as hundreds of years ago.=这枚纯金的乌鲁赫徽章是在对梅夫蒂姆国际贸易区进行初步勘探时发现的，据说是古代雷泽尼德帝国最古老的遗物之一。这些保存完好的复杂宗教雕刻仍具有与数百年前相同的象征意义。
+
+Bull Figurine\n=公牛雕像\n
+A shining golden statuette dating from the rule of Queen Lyza. The delicate floral engravings on the base symbolize the bountiful lands of Rizia, while the indomitable bull of House Toras watches over them. \n=一座闪耀着金色光芒的小雕像，可以追溯到莱莎女王的统治时期。底座上精美的花卉雕刻象征着里齐亚肥沃的土地，而托拉斯家族不屈的公牛则是这片土地的守护者。
+
+Azaro Chess Piece\n=阿扎罗棋子
+Chess is the noblest of games, a testament to the art of strategy. It has also proven to be an excellent way to pass time in palace halls. This beautiful piece was part of a set commissioned by House Azaro, as an ode to their military prowess.\n=国际象棋是最高贵的游戏，是策略艺术的见证。事实证明，它也是宫廷中消磨时间的绝佳方式。这枚精美的棋子是阿扎罗家族委托制作的一套棋子中的一部分，是对其军事实力的颂扬。
+
+Bruno's Dog Toy\n=布鲁诺的狗玩具
+Companionship, trust and most importantly loyalty are all things that should be rightfully demanded by a king from his subjects. Time after time, Bruno has proven he is better at this than most of your court. Good boy. =友谊、信任，最重要的是忠诚，这些都是国王理应从臣民那里得到的。布鲁诺一次又一次地证明了他在这方面比大多数人都要好。
+
+RRN Rizania Scale Model=里齐尼亚号模型
+Fast, elegant, modern, but most importantly: comfortable. All amenities that could possibly be desired are present on this seafaring vessel. The RRN Rizania yacht is truly fit for a modern king and this scale model serves as a constant reminder that it’s yours.\n=快速、优雅、现代，但最重要的是：舒适。在这艘航海巨轮上，所有可能需要的设施一应俱全。里齐尼亚号游艇是真正适合现代国王的游艇，而这个比例模型则时刻提醒着人们，它是属于您的。
+
+Mandragora Extract\n=曼陀罗草提取物
+A few drops of this concentrated mandragora extract allow the faithful a glimpse of the religious spheres, or so the wisemen say. It is also known that a few too many drops can have catastrophic effects… =据智者所说，只需几滴这种浓缩曼陀罗草提取液，信徒们就能一窥宗教世界。然而，据说服用过多会导致灾难性的后果…
+
+Pabel's Poem\n=帕贝尔的诗
+While there might still be some room for improvement on the poetic side of things, this poem gifted to you by your friend and butler Pabel serves as a memory of the times you have spent together, and provides hope for what is to come. \n=虽然在诗歌创作方面可能仍有一些改进的空间，但这首由你的朋友兼管家帕贝尔送给你的诗可以让你回忆你们在一起度过的时光，并为未来的生活带来了希望。
+
+ROG Plaque\n=里齐亚石油天然气公司牌匾
+Rizian Oil and Gas serves as a source of pride, a symbol for the nation’s self sufficiency and independence. This industrial yet elegant looking plaque, dedicated to the Aureus Gas Field, serves as a constant reminder of the path walked to achieve this goal. =里齐亚石油和天然气公司是里齐亚人的骄傲，是国家自给自足和独立的象征。这块工业化但又不失典雅的牌匾是专为奥雷乌斯气田设计的，时刻提醒着人们为实现这一目标所走过的道路。
+
+Hattersley Egg\n=哈特斯利蛋
+Part of a series of similar eggs crafted by the famed Rumburgian goldsmith Benjamin C. Hattersley, commissioned during the late Alfred II’s reign on behalf of Rumburg’s Monarchy. Only eight are known to be in existence, with this particular piece inlaid with emeralds and lapis lazuli. =这是由著名的伦堡金匠本杰明·C·哈特斯利制作的一系列类似彩蛋中的一部分，这些彩蛋是在阿尔弗雷德二世统治末期代表伦堡君主委托制作的。现存的只有八件，这件特别的作品镶嵌着祖母绿和青金石。 
+
+Wehzek Doorstop\n=韦伦门挡
+Carved out of the finest Wehzek spruce, plated with gold and decorated with elegant gemstones, this doorstop is part of a long tradition of ornate woodworking deeply rooted in Wehlen’s heartlands. Some are known to commend its multifunctional use.=由最好的韦伦云杉雕刻而成，镀金并饰有优雅的宝石。这个门挡是韦伦中心地带的华丽木工悠久传统的一部分。有些人称赞它的多用途功能。
+
+Morellan Tin Bird\n=莫雷拉铁鸟
+An exquisitely crafted tin bird created by the famous artisans of Morella. A simple wind up mechanism allows it to flap its wings and stamp its feet. \n\nAlthough these days a common toy in a lot of Morellan households, due to absence of mass production birds like this are prized in nations across Merkopa.=莫雷拉著名工匠制作的精致铁鸟。简单的发条装置就能让其扇动翅膀和跺脚。\n\n尽管现在这种玩具在莫雷拉的许多家庭中都很常见，但由于没有大规模生产，这种鸟在梅尔科帕各国都很珍贵。
+
+Crown of Pales=帕雷王冠
+The Crown of Pales, although inferior to your own, is nevertheless an impressive sight. Made of solid gold and adorned with large white pearls and gemstones, it once served as a symbol of the Reinharts' reign over an independent Grand Duchy.\n\nNow, it sits on your desk, demonstrating Rizia's rightful reclamation of the breakaway province.=帕雷王冠虽然相比您的稍显逊色，但仍然令人印象深刻。它由纯金制成，装饰着巨大的白色珍珠和宝石，曾是莱因哈特统治独立大公国的象征。\n\n现在，它就摆在您的办公桌上，彰显着里齐亚对这个分裂省份的合法收复。
+
+St. Dast's Scepter=圣达斯特权杖
+The St. Dast Scepter is a revered artifact, known for its intricate craftsmanship and deep symbolic meaning. Its handle is divided into eleven segments, each representing one of the Pillars of Nurity, adorned with symbols that embody these core principles. \n\nAccording to legend, master artisan Dorian Etxeberria had a vivid dream in which St. Dast appeared, urging him to create the scepter to encapsulate the Pillars of Nurity. Driven by this divine vision, Dorian meticulously designed and forged the scepter, believing it to be his sacred duty to honor the saint's legacy.=圣达斯特权杖是一件受人尊敬的圣器，以其复杂的工艺和深刻的象征意义而闻名。它的手柄分为十一段，每段代表一个纯洁支柱，上面装饰着体现这些核心原则的符号。据传说，工匠大师多里安·埃特塞贝里亚曾做过一个生动的梦，梦见圣达斯特出现在梦中，敦促他创造一支包含“纯洁支柱”的权杖。\n\n在这一神圣愿景的驱使下，多里安精心设计并锻造了这把权杖，他认为这是他的神圣职责，是对圣人遗产的尊重。
+
+Lucita's Dagger=露西塔的匕首
+A small but wickedly sharp weapon with a well-worn grip, designed to be wielded in hand-to-hand combat or hurled towards one's enemy. Its slim profile enables it to be stored very close to one's body without being detected.=这是一把小巧却异常锋利的武器，握柄久经磨砺，既可持握近身格斗，亦可作为飞刃远程投掷。其纤薄利落的造型能完美贴合身体轮廓隐蔽收纳，令人无从察觉。
+
+Vulpitzer Award=Vulpitzer奖
+Unrivaled in prestige and distinction, the Vulpitzer Award is a symbol of utmost achievement on the globe. Its radiant presence on your desk embodies a profound testament to extraordinary contribution, unwavering integrity, and the audacious pursuit of truth. Every shimmering facet of this award echoes with the influential actions of its holder, serving as a beacon of inspiration and a reminder of their indomitable spirit.=Vulpitzer 奖是全球最高成就的象征，其声望和荣誉无与伦比。它在您的办公桌上光芒四射，是对非凡贡献、坚定诚信和大胆追求真理的有力证明。\n\n奖杯每一处熠熠生辉的棱角，皆回荡着获奖者的不朽功业，既是启迪世人的精神灯塔，亦是对其不屈精神的永恒铭记。
+
+Royal Gold Bar=皇家金条
+A token of Rizia’s wealth and riches, eternalized into this one kilogram bar of solid gold and ornate golden coin. Mined by Rizia’s Royal Gold, may it bring great prosperity to its owner and serve as a token of gratitude and creation. =里齐亚财富的象征，永恒地凝结在这块一公斤重的纯金条和华丽的金币中。由里齐亚皇家黄金开采，愿它能为拥有者带来巨大的繁荣，并作为感恩和创造的象征。
+
+
+
+

@@ -1,0 +1,22 @@
+The Old Guard will not execute this presidential power.=守旧派不会执行这一总统权力。
+You do not have sufficient decree powers.=您没有足够的法令权力。
+The USP will block this decree.=统一索德兰党将阻止这项法令。
+
+Lack of equipment to enact decree=没有足够的装备颁布法令
+Insufficient treasury revenues to enact decree=国库收入不足以颁布法令
+Transactions blocked by AN sanctions=被国际联盟制裁阻止
+Insufficient authority to enact decree=没有足够的权威颁布法令
+Insufficient energy to enact decree=没有足够的能源颁布法令
+Insufficient energy production to enact decree=没有足够的能源生产颁布法令
+Insufficient Bomber Planes to enact decree=没有足够的轰炸机颁布法令
+Insufficient Fighter Planes to enact decree=没有足够的战斗机颁布法令
+Insufficient budget to enact decree=没有足够的预算颁布法令
+Not enough energy supply in global market=全球市场没有足够的能源
+Insufficient military ships to enact decree=没有足够的军舰颁布法令
+Insufficient military submarines to enact decree=没有足够的潜艇颁布法令
+Insufficient military equipment to enact decree=没有足够的装备颁布法令
+Insufficient support vehicles to enact decree=没有足够的支援车辆颁布法令
+Insufficient tanks to enact decree=没有足够的坦克颁布法令
+Insufficient aircraft to enact decree=没有足够的飞机颁布法令
+
+The Grand Vizier wants to speak with you before you sign this decree.=大维齐尔想在您签署这项法令之前和您谈谈。

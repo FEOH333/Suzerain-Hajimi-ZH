@@ -1,0 +1,19 @@
+Character Customization=角色自定义
+Choose the distinct look of President Anton Rayne. The confirmed style will remain throughout the story, and you won't be able to change it later.=选择安东·雷恩总统的外观。确认的外观将在整个故事中保持不变，并且您将无法在之后更改它。
+Anton Rayne=安东·雷恩
+4th President of Sordland=索德兰第四任总统
+Elected In:=当选时间：
+Political Party:=政党:
+United Sordland Party=统一索德兰党
+Choose the distinct look of King Romus Toras. The confirmed style will remain throughout the story, and you won't be able to change it later.=选择罗穆斯·托拉斯国王的外观。确认的外观将在整个故事中保持不变，并且您将无法在之后更改它。
+Romus Toras=罗穆斯·托拉斯
+15th Monarch of Rizia=里齐亚第十五任君主
+Ascended In:=登基时间:
+Rizian National Coalition=里齐亚全国联盟
+
+
+
+
+
+
+

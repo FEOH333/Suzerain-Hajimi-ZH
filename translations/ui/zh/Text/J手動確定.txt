@@ -1,0 +1,187 @@
+// 哈基米汉化整合包 V4 - 正则与高频界面词条（修复原版正则与4.0补全）
+
+// 动态 HUD 与存档界面正则
+r:"^New Save - ([\S\s]+)$"=新存档 - $1
+r:"^Final - ([\S\s]+)$"=最终存档 - $1
+r:"^File Name: - ([\S\s]+)$"=文件名：$1
+r:"^File Name: ([\S\s]+)$"=文件名：$1
+r:"^Version: - ([\S\s]+)$"=版本：$1
+r:"^Version: ([\S\s]+)$"=版本：$1
+r:"^Authority ([\S\s]+)$"=权威 $1
+r:"^Budget ([\S\s]+)$"=预算 $1
+r:"^Energy ([\S\s]+)$"=能源 $1
+r:"^Personal Wealth ([\S\s]+)$"=个人财富 $1
+r:"^Government Budget ([\S\s]+)$"=政府预算 $1
+r:"^TV Budget ([\S\s]+)$"=电视预算 $1
+r:"^Stress ([\S\s]+)$"=压力 $1
+r:"^Ratings ([\S\s]+)$"=收视率 $1
+r:"^Per Turn: ([\S\s]+)$"=每回合：$1
+r:"^([0-9]+)/([0-9]+) Assigned$"=已派遣 $1/$2
+r:"^([0-9]+)/([0-9]+) Cloud Saves$"=云存档 $1/$2
+r:"^([0-9]+) selected$"=已选择 $1 项
+r:"^Cost: ([\S\s]+)$"=花费：$1
+r:"^Last Login: ([\S\s]+)$"=上次登录：$1
+r:"^Reward in ([0-9]+)s$"=$1 秒后领取奖励
+
+// 宗教分布
+r:"^Wruhecism: ([\S\s]+)$"=乌鲁赫教：$1
+r:"^Reformed Nurity: ([\S\s]+)$"=改革努里蒂：$1
+r:"^Dastnurity: ([\S\s]+)$"=达斯特努里蒂：$1
+r:"^Jolaism: ([\S\s]+)$"=约拉教：$1
+r:"^Zaranism: ([\S\s]+)$"=扎兰教：$1
+r:"^Golcondism: ([\S\s]+)$"=戈尔康德派：$1
+r:"^Zaranism/Zaranurity: ([\S\s]+)$"=扎兰教/扎兰努里蒂：$1
+
+// 民族/语言分布（修复 布尔徳 -> 布尔德、索德 -> 索德兰）
+r:"^Rizian: ([\S\s]+)$"=里齐亚：$1
+r:"^Rumburgian: ([\S\s]+)$"=伦堡：$1
+r:"^Wehzek: ([\S\s]+)$"=韦伦：$1
+r:"^Lespian: ([\S\s]+)$"=莱斯皮亚：$1
+r:"^Morellan: ([\S\s]+)$"=莫雷拉：$1
+r:"^Zanzan: ([\S\s]+)$"=赞扎：$1
+r:"^Nibiyan: ([\S\s]+)$"=尼比亚：$1
+r:"^Qinali: ([\S\s]+)$"=钦纳：$1
+r:"^Sordish: ([\S\s]+)$"=索德兰：$1
+r:"^Agnolian: ([\S\s]+)$"=阿格诺利亚：$1
+r:"^Agno-Sordish: ([\S\s]+)$"=阿格诺-索德兰：$1
+r:"^Derdian: ([\S\s]+)$"=德迪亚：$1
+r:"^Bludish: ([\S\s]+)$"=布尔德：$1
+r:"^Kyrutian: ([\S\s]+)$"=基鲁特：$1
+r:"^Kyrutean: ([\S\s]+)$"=基鲁特：$1
+r:"^Valgish Palesians: ([\S\s]+)$"=瓦尔戈斯-帕雷：$1
+r:"^Valgish: ([\S\s]+)$"=瓦尔戈斯：$1
+r:"^Palesian: ([\S\s]+)$"=帕雷：$1
+r:"^Arcasian: ([\S\s]+)$"=阿卡西亚：$1
+r:"^Contanan: ([\S\s]+)$"=康塔纳：$1
+r:"^Galmish: ([\S\s]+)$"=加尔姆兰：$1
+r:"^Zaerish: ([\S\s]+)$"=扎尔兰：$1
+
+// 省份与地区
+r:"^Cardesse-Montaklar Province: ([\S\s]+)$"=卡德塞-蒙塔克拉省：$1
+r:"^Pales Province: ([\S\s]+)$"=帕雷省：$1
+r:"^Brenas Province: ([\S\s]+)$"=布雷纳斯省：$1
+r:"^Valenqiris Province: ([\S\s]+)$"=瓦伦基里斯省：$1
+r:"^Rizia Imperii Province: ([\S\s]+)$"=里齐亚帝国省：$1
+r:"^City State of Iza: ([\S\s]+)$"=伊扎市：$1
+r:"^Zille Province: ([\S\s]+)$"=齐勒省：$1
+r:"^Pales Administrative District: ([\S\s]+)$"=帕雷行政区：$1
+r:"^Gruni Region: ([\S\s]+)$"=格鲁尼地区：$1
+r:"^Greater Holsord Region: ([\S\s]+)$"=大霍尔索德地区：$1
+r:"^Lorren Region: ([\S\s]+)$"=洛伦地区：$1
+r:"^Bergia Region: ([\S\s]+)$"=贝吉亚地区：$1
+r:"^Gelsland Region: ([\S\s]+)$"=盖尔斯兰地区：$1
+r:"^Agnland Region: ([\S\s]+)$"=阿格兰地区：$1
+r:"^Nargis Region: ([\S\s]+)$"=纳尔吉斯地区：$1
+
+// 议会选举比例
+r:"^Rizian National Coalition: ([\S\s]+)$"=里齐亚民族联盟：$1
+r:"^Rizian Peoples Party: ([\S\s]+)$"=里齐亚人民党：$1
+r:"^Rizian People's Party: ([\S\s]+)$"=里齐亚人民党：$1
+r:"^Others: ([0-9\.]+)%$"=其他：$1%
+r:"^Others: ([\S\s]+)$"=其他：$1
+r:"^Other: ([\S\s]+)$"=其他：$1
+USP: 37.0%=统一索德兰党：37.0%
+PFJP: 20.0%=人民自由与正义党：20.0%
+NFP: 11.0%=民族阵线党：11.0%
+Others & Invalid: 15.0%=其他及无效票：15.0%
+WPB: 9.0%=布尔德工人党：9.0%
+CPS: 8.0%=索德兰共产党：8.0%
+
+// 货币与人口数量正则（修复 [1-9]+ 无法匹配 10/20/30 等含 0 数字的 bug！）
+r:"^0\.([0-9]) Billion RG$"=$1 亿里齐亚盾
+r:"^([1-9][0-9]*)\.([0-9]) Billion RG$"=$1$2 亿里齐亚盾
+r:"^([0-9]+) Billion RG$"=$10 亿里齐亚盾
+r:"^0\.([0-9]) Billion SR$"=$1 亿索德兰元
+r:"^([1-9][0-9]*)\.([0-9]) Billion SR$"=$1$2 亿索德兰元
+r:"^([0-9]+) Billion SR$"=$10 亿索德兰元
+sr:"^([1-9][0-9]*)(\.[0-9] Million)$"=$1$2
+sr:"^(0)(\.[0-9] Million)$"=$2
+.1 Million=10 万
+.2 Million=20 万
+.3 Million=30 万
+.4 Million=40 万
+.5 Million=50 万
+.6 Million=60 万
+.7 Million=70 万
+.8 Million=80 万
+.9 Million=90 万
+sr:"^([0-9]+) (Million)$"=$1$2
+Million=00 万
+
+// 序数词（补全 $ 结尾锚点，防止误匹配含序数的长句！）
+r:"^([0-9]+)th$"=第 $1 名
+r:"^([0-9]*3)rd$"=第 $1 名
+r:"^([0-9]*2)nd$"=第 $1 名
+r:"^([0-9]*1)st$"=第 $1 名
+1st=第 1 名
+
+// 对话发言人“你”与成就/战役/故事选择
+r:"^Achievement: ([\S\s]+)$"=成就：$1
+sr:"^(\n<color%3D#D9D6D6><alpha%3D#FF><voffset%3D0.5em><font%3DLora-Regular SDF><size%3D21><uppercase><color%3D#1C477D><alpha%3D#FF>You</color></uppercase></size></font> :</voffset>\n<margin%3D1em><alpha%3D#FF>) ([\S\s]+)$"=$1$2
+\n<color%3D#D9D6D6><alpha%3D#FF><voffset%3D0.5em><font%3DLora-Regular SDF><size%3D21><uppercase><color%3D#1C477D><alpha%3D#FF>You</color></uppercase></size></font> :</voffset>\n<margin%3D1em><alpha%3D#FF>=\n<color%3D#D9D6D6><alpha%3D#FF><voffset%3D0.5em><font%3DLora-Regular SDF><size%3D21><uppercase><color%3D#1C477D><alpha%3D#FF>你</color></uppercase></size></font> :</voffset>\n<margin%3D1em><alpha%3D#FF>
+r:"^Campaign: ([\S\s]+)$"=战役：$1
+r:"^In Story Selection\nDate: ([\S\s]+)$"=故事选择中\n日期：$1
+r:"^Date: ([\S\s]+)$"=日期：$1
+r:"^Current Story: Sordland\nDate: ([\S\s]+)$"=当前故事：索德兰\n日期：$1
+r:"^Current Story: Rizia\nDate: ([\S\s]+)$"=当前故事：里齐亚\n日期：$1
+r:"^Current Story: The Neutral Lens\nDate: ([\S\s]+)$"=当前故事：中立视角\n日期：$1
+r:"^Current Story: Neutral Lens\nDate: ([\S\s]+)$"=当前故事：中立视角\n日期：$1
+Current Story: The Neutral Lens=当前故事：中立视角
+Current Story: Neutral Lens=当前故事：中立视角
+r:"^Current Story: ([\S\s]+)\nDate: ([\S\s]+)$"=当前故事：$1\n日期：$2
+r:"^Current Story: ([\S\s]+)$"=当前故事：$1
+r:"^Story Selection - ([\S\s]+)$"=故事选择 - $1
+r:"^Sordland - ([\S\s]+)$"=索德兰 - $1
+r:"^Rizia - ([\S\s]+)$"=里齐亚 - $1
+r:"^The Neutral Lens - ([\S\s]+)$"=中立视角 - $1
+r:"^Neutral Lens - ([\S\s]+)$"=中立视角 - $1
+r:"^Turn ([0-9]+)$"=第 $1 回合
+r:"^Turn ([0-9]+)([\S\s]+)$"=第 $1 回合$2
+Turn=回合
+
+// 国家详情与常用词条
+Population:=人口：
+Population Ranking:=人口排名：
+Official Language(s):=官方语言：
+Official Language(S):=官方语言：
+Leader:=领导人：
+GDP:=GDP：
+GDP World Rank:=GDP 世界排名：
+Capital:=首都：
+GDP Ranking:=GDP 排名：
+Relations:=关系：
+Friendly=友好
+Neutral=中立
+Unfriendly=不友好
+Hostile=敌对
+Allied=盟友
+Military:=军事：
+Strong=更胜一筹
+Equivalent=不分伯仲
+Weak=略逊一筹
+Overwhelming=压倒优势
+A Morgna wes core=A Morgna wes core
+Glovurius axa Rizia=Glovurius axa Rizia
+Yes=是
+No=否
+Checkpoint=检查点
+Default=默认
+On=开
+Off=关
+You have obtained this item on: =您在以下日期获得此物品：
+
+// HUD 预算/资源悬停提示补全（V3.1 新增：min/max、Per Turn:、Total:）
+Per Turn:=每回合：
+Total:=合计：
+<u>Total:</u>=<u>合计：</u>
+r:"^Per Turn:(\n+)(<color[^>]+>\([+-]?[0-9.,]+\)</color> )<u>Total:</u>([\S\s]+?)(\n+)(<color[^>]+>\([+-]?[0-9.,]+\)</color> )<u>Total:</u>([\S\s]+)$"=每回合：$1$2<u>合计：</u>$3$4$5<u>合计：</u>$6
+r:"^Per Turn:(\n+)(<color[^>]+>\([+-]?[0-9.,]+\)</color> )<u>Total:</u>([\S\s]+)$"=每回合：$1$2<u>合计：</u>$3
+r:"^([\S\s]+?)( <alpha[^>]+><size[^>]+>)\(min: (-?[0-9]+), max: (-?[0-9]+)\)(</size>)$"=$1$2（下限：$3，上限：$4）$5
+r:"^([\S\s]+?)( <alpha[^>]+><size[^>]+>)\(min: (-?[0-9]+)\)(</size>)$"=$1$2（下限：$3）$4
+r:"^([\S\s]+?)( <alpha[^>]+><size[^>]+>)\(max: (-?[0-9]+)\)(</size>)$"=$1$2（上限：$3）$4
+r:"^([\S\s]+?) \(min: (-?[0-9]+), max: (-?[0-9]+)\)$"=$1（下限：$2，上限：$3）
+r:"^([\S\s]+?) \(min: (-?[0-9]+)\)$"=$1（下限：$2）
+r:"^([\S\s]+?) \(max: (-?[0-9]+)\)$"=$1（上限：$2）
+r:"^\(min: (-?[0-9]+), max: (-?[0-9]+)\)$"=（下限：$1，上限：$2）
+r:"^\(min: (-?[0-9]+)\)$"=（下限：$1）
+r:"^\(max: (-?[0-9]+)\)$"=（上限：$1）

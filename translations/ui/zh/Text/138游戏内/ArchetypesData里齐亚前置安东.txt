@@ -1,0 +1,11 @@
+The Idealist=理想主义者
+Regionalist, Pragmatic, \nMan of the People=地区主义，务实，人民公仆
+A pragmatic leader who balanced Sollist traditions with populist reforms, earning the trust of the common citizen. Charismatic and idealistic, he presents himself as a man of the people, promising a new era of unity and prosperity.=一位务实的领导人，在索尔主义传统与民粹主义改革之间取得了平衡，深受普通民众信任。其富有魅力和理想主义，以人民的形象示人，承诺开创一个团结和繁荣的新时代。
+
+The Populist=民粹主义者
+Authoritarian, Idealist, \nEastern Aligned=威权，理想，倾向东方
+A strong-willed populist who can rally crowds with his vision of a powerful and united Sordland. Eastern-aligned and deeply idealistic, he sees national strength and sovereignty as the highest priorities.=一位意志坚定的民粹主义者，能够利用对强大团结索德兰的愿景号召群众。其倾向东方，深具理想主义色彩，将国家实力和主权视为重中之重。
+
+The Opportunist=机会主义者
+Globalist, Flexible, \nWestern Aligned=全球，灵活，倾向西方
+An upstanding businessman and a survivor of Sordish politics above all else. Western-aligned yet pragmatic, he plays all sides to secure his vision of a globally integrated Sordland.=一位正直的商人，在索德兰政坛中脱颖而出。其倾向西方，但又非常务实。多方周旋以实现他心目中索德兰融入全球的愿景。

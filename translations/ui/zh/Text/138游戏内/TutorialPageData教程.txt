@@ -1,0 +1,72 @@
+Objective=目标
+• Capture all objectives <sprite name\="objective"> and hold them. Gain as much territory as possible and thwart enemy attacks to protect it.=• 夺取 <sprite name\="objective"> 并守住所有目标。获得尽可能多的领土，并挫败敌人的进攻。
+
+Map Overview=图标概述
+Mountains <sprite name\="mountain">:\n<indent\=5%> • Mountaineers can move freely from, to and on <sprite name\="mountain"> while also getting a bonus on stats. Regular units get a <sprite name\="defence"> bonus but a <sprite name\="attack"> penalty while also being locked <sprite name\="movementlocked"> from further actions for the remaining turn after moving to <sprite name\="mountain">.</indent>\nFortifications <sprite name\="fortlevel1"><sprite name\="fortlevel2">:\n<indent\=5%> • These tiles give the occupying units a bonus on <sprite name\="defence">. </indent>\nAnti-Air <sprite name\="antiair">:\n<indent\=5%> • These tiles protect occupying and adjacent friendly units from being bombed <sprite name\="bombed"> in an Air Strike. Protection only applies to units of the same allegiance as the tile.</indent>\nCoastal Artillery <sprite name\="coastalartillery">:\n<indent\=5%> • These tiles will deal damage to enemy Naval Units on adjacent tiles. The tile allegiance determines the effect on the adjacent unit.</indent>\nAir Field <sprite name\="airbase">:\n<indent\=5%> • These tiles hold the Air Strike power of the enemy. Capturing them will lower the enemies Air Strike capabilities. </indent>=山地 <sprite name\="mountain">：\n<indent\=5%> • 山地师可以在山地 <sprite name\="mountain"> 自由移动，同时还能获得属性加成。普通单位可以获得防御 <sprite name\="defence"> 和攻击 <sprite name\="attack"> 属性加成，但在移动到山地 <sprite name\="mountain"> 时会锁定一回合 <sprite name\="movementlocked"> 。</indent>\n堡垒 <sprite name\="fortlevel1"><sprite name\="fortlevel2">：\n<indent\=5%> • 堡垒地块可以给予占领单位防御 <sprite name\="defence"> 。</indent>\n防空 <sprite name\="antiair">：\n<indent\=5%> • 防空地块可以保护占领单位和邻近地块的友军单位免受轰炸 <sprite name\="bombed">。</indent>\n岸防炮 <sprite name\="coastalartillery">：\n<indent\=5%> • 岸防地块将对相邻海上地块的敌方海军单位造成伤害。</indent>\n机场 <sprite name\="airbase">：\n<indent\=5%> • 占领机场地块将降低敌方的空袭能力。</indent>
+
+Units=单位
+Units have 4 different stats: \n<indent\=5%> • Organization <sprite name\="organization">\n<indent\=5%> • Attack <sprite name\="attack">\n<indent\=5%> • Defense <sprite name\="defence">\n<indent\=5%> • Support <sprite name\="support">\n=单位有 4 种不同的属性：\n<indent\=5%> • 组织 <sprite name\="organization">\n<indent\=5%> • 攻击 <sprite name\="attack">\n<indent\=5%> • 防御 <sprite name\="defence">\n<indent\=5%> • 支援 <sprite name\="support">\n
+
+Movement=移动
+• Default: Move to any free adjacent tile, or swap positions with a friendly unit.\n• Supply Lines: Vehicles can move up to 2 tiles on Supply Lines.\n• Mountains <sprite name\="mountain"> : Units other than Mountaineers get movement locked <sprite name\="movementlocked">.\n• Sea: Naval Units have a larger range and can move to any free tile on the sea that is not blockaded <sprite name\="blockaded">.=• 默认：单位可以移动到任何空闲的相邻地块，或与友方单位交换位置。\n• 补给线：载具单位最多可以在补给线上移动 2 个地块。\n• 山地 <sprite name\="mountain">：除了山地师以外的其他单位在移动到山地时会被锁定一回合 <sprite name\="movementlocked"> 。 \n• 海洋：海军单位拥有更大的范围，可以移动到海上任何未被封锁 <sprite name\="blockaded"> 的空闲地块。
+
+Attack=攻击
+• A Land Unit can attack adjacent enemy units or cities with > 0 <sprite name\="organization"> if they are not part of a battle yet. Supporting units, that are part of a battle, can also be attacked.\n• A Naval Unit can attack, even if its several tiles away. The unit will automatically move to an adjacent tile and attack.\n=• 一个地面单位可以在组织度 <sprite name\="organization"> > 0  的情况下攻击相邻地块的敌方单位或城市。作为战斗一部分的支援单位也可以被攻击。\n• 海军单位在几格之外也可以自动移动到相邻地块进行攻击。\n
+
+Land Battle=地面战斗
+Attacking or being attacked will trigger a battle.\n<indent\=5%> • A battle that has equal points on both sides will end in favor of the defender. The attacker will lose 1 <sprite name\="organization">.\n<indent\=5%> • If a defending unit drops to 0 <sprite name\="organization"> it either gets overrun by the attacker or pushed back to a free adjacent tile if available.\n<indent\=5%> • If a defending city drops to 0 <sprite name\="organization"> it will change its allegiance.\n<indent\=5%> • Attacking an enemy unit that has 0 <sprite name\="organization">, results in overrunning <sprite name\="overrun"> them and overtaking their tile.=攻击或被攻击都会触发一场战斗。\n<indent\=5%> • 一场双方积分相等的战斗将有利于防守方。攻击单位将损失 1 组织度 <sprite name\="organization">。\n<indent\=5%> • 如果防守单位的组织度 <sprite name\="organization"> 下降到 0 ，其要么被攻击单位摧毁，要么会被推回到空闲的相邻地块（如果有的话）。\n<indent\=5%> • 如果一个防守城市的组织度 <sprite name\="organization"> 下降到 0 ，其将被进攻方占领。\n<indent\=5%> • 攻击一个组织度 <sprite name\="organization"> 为 0 的敌方单位 ，会将其摧毁 <sprite name\="overrun"> 并占领该单位所在的地块。
+
+Support=支援
+• Units can support friendly units in battle. Their <sprite name\="support"> will be added to the battle calculation.\n• Friendly units have to be adjacent to the attacking unit or adjacent to the defending unit to be able to support the battle. \n• Ships can support land and naval battles but Land Units can not support naval Battles.\n• Enemy Land Units will automatically support battles when attacking or being attacked.\n=• 单位可以在战斗中支援友方单位。他们的支援度 <sprite name\="support"> 将被添加到战斗计算中。\n• 友方单位必须与攻击单位或防守单位相邻才能支援战斗。\n• 舰船可以支援陆战和海战，但地面单位不能支援海战。\n• 敌方地面单位在攻击或被攻击时会自动支援战斗。
+
+Fortify=防御
+By selecting a unit and clicking on it's own tile again, it can be Fortified <sprite name\="fortify">. This will give a bonus of +1 <sprite name\="defence"> and heal +1 <sprite name\="organization"> per turn. \n<indent\=5%> • A fortified unit can not move or support until the next turn.\n<indent\=5%> • A fortified unit with 0 <sprite name\="organization"> can still be overrun <sprite name\="overrun">.=通过选择并再次点击可以强化 <sprite name\="fortify"> 一个单位 。这将提供 +1 防御 <sprite name\="defence"> 和每回合 +1 组织度 <sprite name\="organization"> 的奖励。 \n<indent\=5%> • 一个被强化的单位在下一回合之前都不能移动或支援。\n<indent\=5%> • 组织度 <sprite name\="organization"> 归零的单位仍然可以被摧毁 <sprite name\="overrun">。
+
+Air Strikes and Air Support=空袭和空中支援
+Any unit that is not within the protective range of a friendly Anti-Air tile <sprite name\="antiair"> can be the target of an air strike.\n<indent\=5%> • Air strikes will cause damage to a unit's <sprite name\="organization">. Struck supporting units will be removed from the current battle they are supporting.\n\nAny player unit that is not within the range of an enemy Anti-Air tile <sprite name\="antiair"> and is in an active battle, can be supported from the air. This will give the unit a bonus on its <sprite name\="attack"> or <sprite name\="defence">.\n\nBoth air strikes and air support have a cooldown of several turns before being available for use again.=任何不在友方防空保护 <sprite name\="antiair"> 范围内的单位都可能成为空袭的目标。\n<indent\=5%> • 空袭会对单位组织度 <sprite name\="organization"> 造成伤害。被空袭的支援单位将不再能支援当前战斗。\n\n • 任何不在敌方防空保护 <sprite name\="antiair"> 范围内的友方单位都可以得到空中支援。这将给单位提供攻击 <sprite name\="attack"> 和 <sprite name\="defence"> 防御加成。\n\n空袭和空中支援都有数个回合的冷却时间，之后才能再次使用。
+
+Paratroopers and Marines=伞兵和海军陆战队
+Depending on the kind of military investments, Paratroopers or Marines can be deployed behind enemy lines.\n<indent\=5%> • Paratroopers can be deployed on highlighted tiles.\n<indent\=5%> • Marines can be deployed on highlighted shore tiles..=根据军事投资的种类，伞兵或海军陆战队可以被部署在敌后。\n<indent\=5%> • 伞兵可以部署在高亮显示的地块。\n<indent\=5%> • 海军陆战队可以部署在高亮显示的海岸地块。
+
+Supply Lines=补给线
+Supply Lines are roadways that supply cities and units and give them advantages.\n<indent\=5%> • Cities that are supplied have higher <sprite name\="defence"> and units on active Supply Lines will automatically give +1 <sprite name\="organization"> at the end of a turn. \n<indent\=5%> • Enemy Supply Lines are orange, player Supply Lines are blue and cut off Supply Lines are grey.\n<indent\=5%> • Enemy Reinforcements may spawn on active enemy Supply Lines.=补给线是为城市和单位提供补给并使其获得优势的线路。\n<indent\=5%> • 得到补给的城市会有更高的防御 <sprite name\="defence">。在补给线上的单位每回合能够获得 +1 组织度 <sprite name\="organization">。\n<indent\=5%> • 敌方补给线为橙色，友方补给线为蓝色，被切断的补给线为灰色。\n<indent\=5%> • 敌方的增援部队可能会出现在敌方补给线上。
+
+Naval Support=海军支援
+<indent\=5%> • Naval Units can support each other in battle.\n<indent\=5%> • Naval Units can also support Land Units adjacent to Sea Tiles, unlike Land Units who can not support Naval Battles. \n<indent\=5%> • Naval Units have two different <sprite name\="support">, one for Land Battle Support and one for Naval Battle Support. \n=<indent\=5%> • 海军单位可以在战斗中互相支援。\n<indent\=5%> • 海军单位也可以支援沿海地块的地面单位，但地面单位不能支援海战。 \n<indent\=5%> • 海军单位有两种不同的支援度 <sprite name\="support"> 一种是陆战支援度，一种是海战支援度。\n
+
+Naval Battle=海战
+<indent\=5%> • Naval Units can attack other Naval Units even when they are further away. The unit will automatically move to the enemy unit when attacking.\n<indent\=5%> • Naval Units can not attack Land Units directly.\n<indent\=5%> • Unlike Land Units, Naval Units can move away and disengage from a battle. This will cost 1 Action Point.\n=<indent\=5%> • 海军单位可以攻击其他海军单位，即使彼此不相邻。单位在攻击时将自动移动到敌方单位附近。\n<indent\=5%> • 海军单位不能直接攻击陆地单位。\n<indent\=5%> • 与陆地单位不同，海军单位可以从战斗中撤离。此举需要消耗 1 行动点。
+
+Resources=资源
+Resources like equipment, tanks, trucks etc. are shown here. Spend these to train units.\n\nHover over any unit type in "Available" below to see its training costs.=这里显示的是装备、坦克、支援车等资源。您可将这些资源用于训练部队。\n\n将鼠标悬停在下方“可用”的任何单位类型上，即可查看其训练花费。
+
+Available Units=可用单位
+The number under each unit shows how many units of that type are ready for use.\n\nThe "+" icon indicates that the unit of that type can be trained. Not every unit is available for training. Some units are unlocked by decrees or story decisions.=每个单位的数字表示有多少个该类型的单位可供使用。\n\n点击“+”图标可以训练该类型的单位，但并非每个类型都可以训练。\n\n一些单位可由法令或推进故事获取。
+
+"In Training"=训练
+The "IN TRAINING" section shows the units currently in training. They will be available to deploy in the next turn.\n\nYou can remove units from training by clicking on them in the "IN TRAINING" panel and cancel training.\n\nOnce you hit the "Train" button below, the units in training are locked in and can't be removed anymore. Plan carefully before committing to training units as resources might be limited.=“正在训练”面板显示了当前正在训练的单位。它们将在下一回合可供部署。\n\n您可以点击“正在训练”面板中的单位取消训练。\n\n按下下面的“训练”按钮后，训练中的单位将被锁定，不能再取消训练。在训练单位之前请仔细考虑资源分配。
+
+Gaining More Resources=获取资源
+To increase your resources to train units, sign decrees to build factories, make trade deals or make decisions in favour of the military.=您可以通过签署法令建造工厂，贸易交易或做出支持军方的决定来增加军事资产。
+
+Deployed Units=已部署单位
+The units that are currently out on the battlefield are shown in the "DEPLOYED" panel below.\n\nThe number under each unit shows how many units are deployed at the moment.=在下面的“部署”面板中显示了当前在战场上的单位。\n\n每个类别下的数字显示目前部署了多少个该单位。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

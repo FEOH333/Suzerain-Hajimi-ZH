@@ -1,0 +1,103 @@
+Republic of Lespia=莱斯皮亚共和国
+Fortune, Strength, Liberty=财富、力量、自由
+Perla=佩拉
+PM <link\="0x010000460001742D"><color\=#197787>Patricio Alvarez</color></link><alpha\=#FF>=总理<link\="0x010000460001742D"><color\=#197787>帕特里西奥·阿尔瓦雷斯</color></link><alpha\=#FF>
+Lespian=莱斯皮亚
+Parliamentary Republic=议会共和制
+
+
+Republic of Wehlen=韦伦共和国
+People, Justice, Unity=人民、正义、团结
+Wraclawitz=瓦克拉维茨
+President <link\="0x0100006500007BFA"><color\=#197787>Wiktor Smolak</color></link><alpha\=#FF>=总统<link\="0x0100006500007BFA"><color\=#197787>维克托·斯莫拉克</color></link><alpha\=#FF>
+Wehzek=韦伦
+Presidential Republic=总统共和制
+
+
+Republic of Agnolia=阿格诺利亚共和国
+Freedom or Peril=自由或灭亡
+Staalport=斯塔尔港
+PM <link\="0x0100004600017425"><color\=#197787>Maartin Van Hoorten</color></link><alpha\=#FF>=总理<link\="0x0100004600017425"><color\=#197787>马丁·范·霍顿</color></link><alpha\=#FF>
+Agnolian=阿格诺利亚
+
+
+Kingdom of Rumburg=伦堡王国
+Fear God and Honor the Queen=敬畏上帝，尊敬女王
+Thornbourgh=桑堡
+Queen <link\="0x0100006500007C4F"><color\=#197787>Beatrice Livingston</color></link><alpha\=#FF>=女王<link\="0x0100006500007C4F"><color\=#197787>碧翠斯·利文斯顿</color></link><alpha\=#FF>
+Rumian=伦堡语
+Semi-Constitutional Monarchy=二元君主立宪制
+
+
+Democratic Republic of Valgsland=瓦尔戈斯兰民主共和国
+Through Broken Shackles=冲破枷锁
+Haelm=海尔姆
+Chancellor <link\="0x0100006500007C15"><color\=#197787>Emmerich Hegel</color></link><alpha\=#FF>=总理<link\="0x0100006500007C15"><color\=#197787>埃默里希·黑格尔</color></link><alpha\=#FF>
+Valgish, Galmish, Old Valgish=瓦尔戈斯语、加尔姆语
+Socialist Republic=社会主义共和国
+
+
+Kingdom of Rizia=里齐亚王国
+Anchored in Gold=锚定在黄金上
+Porte Drazon=德拉松港
+King Romus Toras=国王罗穆斯·托拉斯
+Rizian=里齐亚
+
+
+Grand Duchy of Pales=帕雷大公国
+Peace to the Duke=愿大公平安
+Pales=帕雷
+Grand Duke <link\="0x010000520002ACBB"><color\=#197787>Axel Reinhart</color></link><alpha\=#FF>=大公<link\="0x010000520002ACBB"><color\=#197787>阿克塞尔·莱因哈特</color></link><alpha\=#FF>
+Prime Minister Marzen=总理马尔岑
+Palean, Valgish, Rizian=帕雷语、瓦尔戈斯语、里齐亚语
+Absolute Monarchy=绝对君主制
+
+
+Republic of Kyrute=基鲁特共和国
+Progress, Perseverance and Liberty=进步、毅力和自由
+Konstantium=康斯坦丁姆
+Chancellor Inos Adriumer=总理伊诺斯·阿德里默
+Valgish=瓦尔戈斯
+
+
+Nurist Republic of Derdia=德迪亚努里蒂共和国
+Divine God, Prophet Wruhec and the Nurist Republic=神圣上帝、先知乌鲁赫和努里蒂共和国
+Divine God, Prophet Wruhec, and the Nurist Republic=神圣上帝、先知乌鲁赫和努里蒂共和国
+Neael=尼尔
+Supreme Wiseman <link\="0x0100005200023380"><color\=#197787>Jorga Azmal</color></link><alpha\=#FF>=最高智者<link\="0x0100005200023380"><color\=#197787>约尔加·阿兹马尔</color></link><alpha\=#FF>
+Derdian Gerdic=德迪亚语
+<link\="0x0100006500002ACA"><color\=#197787>Derdian</color></link><alpha\=#FF> Gerdic=<link\="0x0100006500002ACA"><color\=#197787>德迪亚</color></link><alpha\=#FF>语
+Theocratic Republic=神权共和制
+
+
+Republic of Morella=莫雷拉共和国
+Out of Many, One=合众为一
+Cavette=卡韦特
+PM <link\="0x0100005200022148"><color\=#197787>Alma Saltana</color></link><alpha\=#FF>=总理<link\="0x0100005200022148"><color\=#197787>阿尔玛·萨尔塔纳</color></link><alpha\=#FF>
+Morellan, Qinali, Valgish=莫雷拉语、钦纳语、瓦尔戈斯语
+
+
+Republic of Sordland=索德兰共和国
+The Morning Will Come, Victory Is Close=黎明将至，胜利在即
+Holsord=霍尔索德
+President <link\="0x0100008E00004A4D"><color\=#197787>Ewald Alphonso</color></link><alpha\=#FF>=总统<link\="0x0100008E00004A4D"><color\=#197787>埃瓦尔德·阿方索</color></link><alpha\=#FF>
+Sordish=索德
+
+
+Independent Zille=齐勒独立国
+Bludish Republic of Zille=齐勒布尔德共和国
+Zille Liberation Front=齐勒解放阵线
+Wruhecist Republic of Zille=齐勒乌鲁赫共和国
+Holy Golcondist Protectorate=神圣戈尔康德保护国
+Zille Inpendentia=齐勒独立万岁
+Zille=齐勒
+President=总统
+Wiseman Lucerio Zano=智者卢西里奥·扎诺
+President Albero Revic=总统阿尔贝罗·雷维克
+President Farsoun Kara=总统法尔松·卡拉
+Prime Minister Lorentia Solv=总理洛伦蒂亚·索尔夫
+Rizian, Wehzek=里齐亚语、韦伦语
+Religious Republic=宗教共和制
+
+
+

@@ -1,0 +1,21 @@
+* text=auto
+
+# Windows batch & PowerShell scripts must keep CRLF on checkout
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+installer/README_安装说明.txt text eol=crlf
+
+# Source, docs & translation files
+*.cs text eol=lf
+*.csproj text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.ini text eol=lf
+*.cfg text eol=lf
+*.txt text eol=lf
+
+# Binary assets
+*.png binary

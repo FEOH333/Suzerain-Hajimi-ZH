@@ -1,0 +1,50 @@
+Act I=第一章
+Act II=第二章
+Act III=第三章
+Act IV=第四章
+
+
+
+Rumburgian=伦堡
+Valgslandian=瓦尔戈斯兰
+Agno-Sordish=阿格诺-索德兰
+Morellan=莫雷拉
+Derdian=德迪亚
+Kyrutean=基鲁特
+Kyrutian=基鲁特
+Qinali=钦纳
+Zanzan=赞扎
+Nibiyan=尼比亚
+Bludish=布尔德
+Agno-S...=阿格诺-索德兰
+Reform...=改革
+Agno-...=阿格诺-索德兰
+Angosor...=阿格诺-索德兰
+Other...=其他...
+Reformed N...=改革努里蒂
+Others & In...=其他
+Others & ...=其他
+Reformed ...=改革努里蒂
+Reformed...=改革努里蒂
+Rumbu...=伦堡族
+Valgish Pal...=瓦尔戈斯-帕雷
+Rizian Peop...=里齐亚人民党
+Zaranism/Z...=扎兰教
+Valgish Pale...=瓦尔戈斯
+
+
+
+5.25 Million=525 万
+0.55 Million=55 万
+1.65 Million=165 万
+1.45 Million=145 万
+0.65 Million=65 万
+1.35 Million=135 万
+0.86 Million=86 万
+121 Million=1.21 亿
+0.31 Million=31 万
+
+
+
+
+
